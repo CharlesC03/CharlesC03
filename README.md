@@ -2,10 +2,10 @@
 <!-- ## About Me -->
 
 ## 🌱 I’m currently learning
-- 
 
 ## 🥰 Things I Love
 - World Latent Models
+- Simultaneous Localization and Mapping (SLAM)
 - [Python](https://www.python.org/) 
 - [Rust](https://www.rust-lang.org/)
 - [Ollama](https://ollama.com)
