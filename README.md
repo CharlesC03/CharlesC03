@@ -2,9 +2,10 @@
 <!-- ## About Me -->
 
 ## 🌱 I’m currently learning
-- Autonomous Field Robotics
+- 
 
 ## 🥰 Things I Love
+- World Latent Models
 - [Python](https://www.python.org/) 
 - [Rust](https://www.rust-lang.org/)
 - [Ollama](https://ollama.com)
